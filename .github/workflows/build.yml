@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o BeachEnderman.zip
-      - run: sed -i 's/client\.util\.math\.Vector3f/util.math.Vector3f/' BeachEnderman/src/main/java/com/beach/mixin/SwimTiltMixin.java
+      - run: sed -i 's/client\.util\.math\.Vector3f/util.math.Vec3f/; s/Vector3f/Vec3f/g' BeachEnderman/src/main/java/com/beach/mixin/SwimTiltMixin.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
